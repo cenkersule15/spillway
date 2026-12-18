@@ -1,5 +1,7 @@
 # Spillway
 
+[Türkçe](README.tr.md) · [English](README.md) · [Deutsch](README.de.md) · [Polski](README.pl.md)
+
 A small Rust query engine that computes filtered, grouped sums from Parquet even when its input buffer is too small to hold the rows. It projects two columns, sorts bounded batches, spills compact sorted runs, and merges matching groups on disk. DuckDB is used only to generate benchmark data and check the results; the engine does not invoke DuckDB.
 
 ## Query
