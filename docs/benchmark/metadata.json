@@ -1,0 +1,10 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "architecture": "x86_64",
+  "duckdb": "2.0.1",
+  "dataset_rows": 1000000,
+  "repeat": 3,
+  "group_domain_size": 100000,
+  "min_amount_cents": 100,
+  "reference_sha256": "d1e61356f92da2b3be9866102f3f3974508df2bc43e0b86edf852c590f3c73cb"
+}

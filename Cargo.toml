@@ -1,0 +1,12 @@
+[package]
+name = "spillway"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.84"
+
+[profile.release]
+lto = true
+
+[dependencies]
+arrow-array = "56"
+parquet = { version = "56", default-features = false, features = ["arrow", "snap", "zstd"] }
